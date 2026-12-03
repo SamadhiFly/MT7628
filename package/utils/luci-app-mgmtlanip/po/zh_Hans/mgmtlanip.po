@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_Hans\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Management LAN IP"
+msgstr "管理 LAN IP"
+
+msgid "Maintain an additional management IPv4 address on LAN and WAN logical interfaces. Interface names must be UCI logical names such as lan or wan, not Linux device names such as br-lan or eth1."
+msgstr "在 LAN 与 WAN 逻辑接口上维护额外的管理 IPv4 地址。接口名必须填写 UCI 逻辑接口名（如 lan、wan），而不是 Linux 设备名（如 br-lan、eth1）。"
+
+msgid "General Settings"
+msgstr "基本设置"
+
+msgid "LAN Interface"
+msgstr "LAN 接口"
+
+msgid "WAN Interface"
+msgstr "WAN 接口"
+
+msgid "Enable service"
+msgstr "启用服务"
+
+msgid "Polling interval (seconds)"
+msgstr "轮询间隔（秒）"
+
+msgid "How often the service checks and fixes the management addresses. Minimum 10 seconds."
+msgstr "服务检查并修正管理地址的间隔，最小 10 秒。"
+
+msgid "Respawn on crash"
+msgstr "异常退出后自动重启"
+
+msgid "Let procd restart the service if it exits unexpectedly."
+msgstr "由 procd 在服务意外退出时将其重新拉起。"
+
+msgid "Service Status"
+msgstr "服务状态"
+
+msgid "Running"
+msgstr "运行中"
+
+msgid "Stopped"
+msgstr "已停止"
+
+msgid "Logical interface name"
+msgstr "逻辑接口名"
+
+msgid "UCI logical interface name, e.g. lan or wan. The service resolves it to the real L3 device through netifd."
+msgstr "UCI 逻辑接口名，例如 lan 或 wan；服务会通过 netifd 解析为实际的三层设备名。"
+
+msgid "Alias index"
+msgstr "别名索引"
+
+msgid "Index used for the address label, e.g. 0 produces <device>:0."
+msgstr "地址 label 使用的索引，例如 0 生成 <device>:0。"
+
+msgid "IPv4 address"
+msgstr "IPv4 地址"
+
+msgid "IPv4 netmask"
+msgstr "IPv4 子网掩码"

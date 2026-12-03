@@ -1,0 +1,14 @@
+{
+	"admin/services/mgmtlanip": {
+		"title": "Management LAN IP",
+		"action": {
+			"type": "cbi",
+			"path": "mgmtlanip",
+			"post": { "cbi.submit": true }
+		},
+		"depends": {
+			"acl": [ "luci-app-mgmtlanip" ],
+			"uci": { "mgmtlanip": true }
+		}
+	}
+}
