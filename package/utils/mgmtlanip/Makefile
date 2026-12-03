@@ -11,7 +11,6 @@ PKG_NAME:=mgmtlanip
 PKG_VERSION:=1.0.5
 PKG_RELEASE:=20220315
 PKG_LICENSE:=GPLv3
-PKG_LICENSE_FILES:=LICENSE
 
 include $(INCLUDE_DIR)/package.mk
 
@@ -19,6 +18,7 @@ define Package/mgmtlanip
   SECTION:=utils
   CATEGORY:=Utilities
   TITLE:=Mgmt LanIP Control
+  DEPENDS:=+ip-full +jsonfilter
   PKGARCH:=all
 endef
 
